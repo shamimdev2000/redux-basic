@@ -19,17 +19,17 @@ function App() {
 
   return (
     <>
-      <div className='bg-fuchsia-400 w-[300px] px-[20px] py-[50px] mx-auto'>
+      <div className='bg-gray-400 w-[600px] px-[20px] py-[100px] mx-auto mt-[170px] rounded-2xl'>
 
-        <div className='text-center'>
-          count: {count}
+        <div className='text-center text-3xl'>
+          Count: {count}
 
         </div>
 
         <div className='text-center space-x-[10px] mt-[20px]'>
 
-          <button className='bg-blue-600 px-[5px] py-[7px] rounded-[8px] text-white' onClick={handleIncrement}>Increment</button>
-          <button className='bg-blue-600 px-[5px] py-[7px] rounded-[8px] text-white' onClick={handleDecrement}>Decrement</button>
+          <button className='bg-gray-600  hover:bg-cyan-950 px-[5px] py-[7px] rounded-[8px] text-white' onClick={handleIncrement}>Increment</button>
+          <button className='bg-gray-600 hover:bg-cyan-950 px-[5px] py-[7px] rounded-[8px] text-white' onClick={handleDecrement}>Decrement</button>
 
         </div>
 
